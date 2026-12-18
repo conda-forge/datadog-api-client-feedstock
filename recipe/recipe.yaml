@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.61.0"
+  version: "2.64.0"
 
 package:
   name: datadog-api-client
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/datadog-api-client/datadog_api_client-${{ version }}.tar.gz
-  sha256: 75a0cf5c5805a6ad76eaf6c0aaddebf43138cca7431ff41b8a17f842c70684e2
+  sha256: 68ef4daa12370d9a5836cfe2ef93ddeb8dea994c9fb11e26415777698a48a1af
 
 build:
   number: 0
